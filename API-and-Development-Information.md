@@ -21,7 +21,7 @@ This project has a number of API endpoints, as well as a websocket endpoint. Thi
   "isAdmin": true
 }
 ```
-## Add Shuttle
+### Add Shuttle
 * This endpoint responds to POST requests, allowing administrators to add shuttles to the database.
 
 **Request Data:**
@@ -65,7 +65,7 @@ This project has a number of API endpoints, as well as a websocket endpoint. Thi
 }
 ```
 
-## Get Shuttles
+### Get Shuttles
 * This endpoint responds to GET requests with the current list of all shuttles in the database.
 * It responds slightly differently for users and administrators.
 
@@ -189,7 +189,7 @@ This project has a number of API endpoints, as well as a websocket endpoint. Thi
 
 **Note how the user response lacks the riders and waitlist arrays.**
 
-## Cancel Shuttle
+### Cancel Shuttle
 * This endpoint responds to POST requests, allowing administrators to cancel shuttles.
 
 **Request Data:**
@@ -205,7 +205,7 @@ This project has a number of API endpoints, as well as a websocket endpoint. Thi
 }
 ```
 
-## Delete Shuttle
+### Delete Shuttle
 * This endpoint responds to POST requests, allowing administrators to delete shuttles from the database.
 
 **Request Data:**
@@ -225,7 +225,7 @@ This project has a number of API endpoints, as well as a websocket endpoint. Thi
 
 
 
-## Signup Shuttle
+### Signup Shuttle
 * This endpoint responds to POST requests, allowing users to signup for a shuttle.
 
 **Request Data:**
@@ -245,7 +245,7 @@ This project has a number of API endpoints, as well as a websocket endpoint. Thi
 }
 ```
 
-## Get User Shuttles
+### Get User Shuttles
 * This endpoint responds to GET requests, and will return the list of shuttles the user is signed up for.
 
 **Response Data:**
@@ -318,7 +318,7 @@ This project has a number of API endpoints, as well as a websocket endpoint. Thi
 ]
 ```
 
-## Unsignup Shuttle
+### Unsignup Shuttle
 * This endpoint responds to POST requests, allowing users to unsignup for a shuttle.
 
 **Request Data:**
