@@ -245,7 +245,7 @@ This project has a number of API endpoints, as well as a websocket endpoint. Thi
 }
 ```
 
-### Get User Shuttles
+## Get User Shuttles
 * This endpoint responds to GET requests, and will return the list of shuttles the user is signed up for.
 
 **Response Data:**
