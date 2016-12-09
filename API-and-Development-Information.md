@@ -187,7 +187,7 @@ This project has a number of API endpoints, as well as a websocket endpoint. Thi
 }
 ```
 
-**Notice how the user response lacks the riders and waitlist arrays.**
+**Note how the user response lacks the riders and waitlist arrays.**
 
 ## Cancel Shuttle
 * This endpoint responds to POST requests, allowing administrators to cancel shuttles.
@@ -221,7 +221,7 @@ This project has a number of API endpoints, as well as a websocket endpoint. Thi
 }
 ```
 
-**Note: Canceling and deleting shuttles are different! Canceling a shuttle makes it inactive, but keeps it in the database. Deleting a shuttle completely removes it from the database.**
+**Note: Canceling and deleting shuttles are different! Canceling a shuttle makes it inactive for signups, but keeps it in the database. Deleting a shuttle completely removes it from the database, without a trace.**
 
 
 
